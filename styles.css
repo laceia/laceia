@@ -373,3 +373,12 @@ section.block.tinted { background: var(--blush); border-block: 1px solid var(--l
 .faq h2 { margin-bottom: 8px; }
 .faq h3 { margin: 28px 0 6px; font-size: 1.15rem; }
 .faq p { margin: 0; }
+
+/* Article photos (added 2026-12-18) */
+.card-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.card-thumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(43,35,32,0.45), transparent 55%); }
+.card-thumb .thumb-label { z-index: 1; }
+.article-hero-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.article-hero-visual span { position: relative; z-index: 1; }
+.article-hero-visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(43,35,32,0.35), transparent 60%); }
+.article-hero-visual::before { display: none; }
