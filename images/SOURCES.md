@@ -1,28 +1,36 @@
 # Laceia site image sources
 
-Audited 2026-12-19. Pin imagery sources are documented separately in pins/*/SOURCES.md (Pexels License).
-For the site images below, no source record was found in the repository except where noted.
-**Unverifiable = licensing NOT confirmed; no copyright clearance is claimed for those rows.**
-Action needed: re-download each unverifiable image from Pexels (or another licensed library) and record URL + photographer here, or replace it.
+Updated 2026-12-19 (improvement pass). All photos below are from **Pexels** under the
+**Pexels License**: free for commercial use, modification allowed, no attribution
+required (recorded here anyway for provenance). Article images were re-derived
+(crop/resize) on 2026-12-19 from the documented Pexels originals kept in
+`pins/v2/src/`, `pins/contrarian/src/` and `pins/glam-demo/src/`, replacing the
+previous unverifiable files at the same URLs. Vertical Pin images in
+`images/pins/` are composites (crop + title text) of the same originals.
 
 | File | Source URL | Photographer | License | Status |
 |---|---|---|---|---|
-| images/articles/christmas-outfit-ideas.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/easy-holiday-hairstyles.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/new-years-eve-hairstyles.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/new-years-eve-outfits.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/skincare-routine-for-beginners.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/sweater-dress-outfit-ideas.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/valentines-day-hairstyles.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/valentines-day-outfit-ideas.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/winter-capsule-wardrobe.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/winter-dinner-party-outfits.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/winter-dry-skin-routine.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/articles/winter-outfits-cold-weather.jpg | https://www.pexels.com/photo/847414/ | Unknown (not recorded) | Pexels License (per publish record 2026-12-19) | Partially verified |
-| images/articles/winter-wedding-guest-outfits.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/categories/jewelry.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/categories/makeup.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/categories/perfume.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
-| images/og-default.jpg | Not recorded in repo | Unknown | Unknown | **Unverifiable** |
+| images/articles/christmas-outfit-ideas.jpg | https://www.pexels.com/photo/model-in-red-dress-sitting-near-christmas-tree-19378216/ | Heriberto Jahir Medina | Pexels License | Verified |
+| images/articles/easy-holiday-hairstyles.jpg | https://www.pexels.com/photo/elegant-young-woman-12471918/ | Anna Malysheva | Pexels License | Verified |
+| images/articles/new-years-eve-hairstyles.jpg | https://www.pexels.com/photo/smiling-woman-with-stylish-makeup-and-hair-33863233/ | Sahfy lenz | Pexels License | Verified |
+| images/articles/new-years-eve-outfits.jpg | https://www.pexels.com/photo/content-woman-winking-and-showing-glass-of-champagne-6113247/ | Julia Larson | Pexels License | Verified |
+| images/articles/skincare-routine-for-beginners.jpg | https://www.pexels.com/photo/7019484/ | Yan Krukau | Pexels License | Verified |
+| images/articles/sweater-dress-outfit-ideas.jpg | https://www.pexels.com/photo/11692863/ | ph.galtri | Pexels License | Verified |
+| images/articles/valentines-day-hairstyles.jpg | https://www.pexels.com/photo/a-beautiful-woman-with-wavy-hair-11165409/ | Lucas Andrade | Pexels License | Verified |
+| images/articles/valentines-day-outfit-ideas.jpg | https://www.pexels.com/photo/young-woman-in-an-elegant-dress-16850176/ | Safari Consoler | Pexels License | Verified |
+| images/articles/winter-capsule-wardrobe.jpg | https://www.pexels.com/photo/woman-in-gray-long-coat-20097984/ | Eddson Lens | Pexels License | Verified |
+| images/articles/winter-dinner-party-outfits.jpg | https://www.pexels.com/photo/6952748/ | cottonbro studio | Pexels License | Verified |
+| images/articles/winter-dry-skin-routine.jpg | https://www.pexels.com/photo/a-woman-applying-cream-on-face-6810869/ | Yaroslav Shuraev | Pexels License | Verified |
+| images/articles/winter-outfits-cold-weather.jpg | https://www.pexels.com/photo/847414/ | Katerina Katsalap | Pexels License | Verified |
+| images/articles/winter-wedding-guest-outfits.jpg | https://www.pexels.com/photo/elegant-woman-in-evening-gown-at-indoor-event-29816044/ | Lucky Digital | Pexels License | Verified |
+| images/categories/makeup.jpg | https://www.pexels.com/photo/457701/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (record) |
+| images/categories/jewelry.jpg | https://www.pexels.com/photo/1454171/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (record) |
+| images/categories/perfume.jpg | https://www.pexels.com/photo/1190829/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (record) |
+| images/categories/nails.jpg | https://www.pexels.com/photo/woman-with-pink-manicure-939834/ | Valeria Boltneva | Pexels License | Verified |
+| images/categories/hair-color.jpg | https://www.pexels.com/photo/blonde-woman-with-elegant-hairstyle-9479711/ | Анастасия Триббиани | Pexels License | Verified |
+| images/og-default.jpg | https://www.pexels.com/photo/elegant-woman-in-evening-gown-with-lights-34362955/ | Andrea Prochilo | Pexels License | Verified |
+| images/pins/*-pin.jpg (13) | Same originals as matching article rows above | Same as article rows | Pexels License | Verified |
 
-Note: category images makeup.jpg / jewelry.jpg / perfume.jpg are no longer displayed on the homepage after 2026-12-19 remediation, but remain in the repo pending source verification or removal.
+Note: Pexels License does not allow selling unaltered copies of photos or implying
+endorsement by the people/brands pictured. Laceia uses cropped/composited versions
+to illustrate editorial guides, which is within the license.
