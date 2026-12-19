@@ -28,8 +28,16 @@ previous unverifiable files at the same URLs. Vertical Pin images in
 | images/categories/perfume.jpg | https://www.pexels.com/photo/1190829/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (record) |
 | images/categories/nails.jpg | https://www.pexels.com/photo/woman-with-pink-manicure-939834/ | Valeria Boltneva | Pexels License | Verified |
 | images/categories/hair-color.jpg | https://www.pexels.com/photo/blonde-woman-with-elegant-hairstyle-9479711/ | Анастасия Триббиани | Pexels License | Verified |
+| images/articles/blush-makeup-ideas.jpg | https://www.pexels.com/photo/457701/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (same original as category image) |
+| images/pins/blush-makeup-ideas-pin.jpg | https://www.pexels.com/photo/457701/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (composite crop + title) |
+| images/articles/chrome-cat-eye-nails.jpg | https://www.pexels.com/photo/woman-with-pink-manicure-939834/ | Valeria Boltneva | Pexels License | Verified (same original as category image) |
+| images/pins/chrome-cat-eye-nails-pin.jpg | https://www.pexels.com/photo/woman-with-pink-manicure-939834/ | Valeria Boltneva | Pexels License | Verified (composite crop + title) |
+| images/articles/perfume-layering-signature-scent.jpg | https://www.pexels.com/photo/1190829/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (same original as category image) |
+| images/pins/perfume-layering-signature-scent-pin.jpg | https://www.pexels.com/photo/1190829/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (composite crop + title) |
+| images/articles/cherry-cola-copper-hair-colour.jpg | https://www.pexels.com/photo/blonde-woman-with-elegant-hairstyle-9479711/ | Анастасия Триббиани | Pexels License | Verified (same original as category image) |
+| images/pins/cherry-cola-copper-hair-colour-pin.jpg | https://www.pexels.com/photo/blonde-woman-with-elegant-hairstyle-9479711/ | Анастасия Триббиани | Pexels License | Verified (composite crop + title) |
 | images/og-default.jpg | https://www.pexels.com/photo/elegant-woman-in-evening-gown-with-lights-34362955/ | Andrea Prochilo | Pexels License | Verified |
-| images/pins/*-pin.jpg (13) | Same originals as matching article rows above | Same as article rows | Pexels License | Verified |
+| images/pins/*-pin.jpg (13 original) | Same originals as matching article rows above | Same as article rows | Pexels License | Verified |
 
 Note: Pexels License does not allow selling unaltered copies of photos or implying
 endorsement by the people/brands pictured. Laceia uses cropped/composited versions
