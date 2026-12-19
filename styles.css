@@ -559,3 +559,11 @@ body.compact-visible main{padding-top:54px}
 @media(max-width:900px){.laceia-subscribe-inner{padding:96px 44px}.laceia-footer{padding:72px 36px 0}.laceia-footer-cols{gap:40px}}
 @media(max-width:820px){.laceia-subscribe{min-height:600px;align-items:flex-end}.laceia-subscribe img.bg{object-position:66% center}.laceia-subscribe::before{background:radial-gradient(130% 80% at 50% 18%,transparent 34%,rgba(22,14,10,.42) 100%),linear-gradient(0deg,rgba(22,14,10,.90) 0%,rgba(22,14,10,.62) 54%,rgba(22,14,10,.10) 100%)}.laceia-subscribe .frame{inset:14px}.laceia-subscribe-inner{padding:64px 30px 56px}.laceia-subscribe-box{max-width:100%}.laceia-subscribe-box h2{font-size:clamp(34px,9.5vw,46px)}.laceia-subscribe .credit{display:none}.laceia-footer{padding:60px 26px 0}.laceia-footer-cols{grid-template-columns:1fr 1fr;gap:40px 26px}.laceia-footer-brand{grid-column:1/-1}.laceia-giant{margin-top:52px}.laceia-giant .word{font-size:clamp(64px,17.5vw,120px)}.laceia-footer-base{justify-content:center;text-align:center}.laceia-footer-base .links a{margin:0 11px}}
 @media(prefers-reduced-motion:reduce){.compact-header,main,.laceia-reveal,.laceia-subscribe img.bg{transition:none!important}.laceia-reveal{opacity:1;transform:none}}
+
+/* global-quality-2026-12-19 */
+::selection{background:#e8cfae;color:#2b1d16}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+img{max-width:100%;height:auto}
+a,button{-webkit-tap-highlight-color:transparent}
+@media (max-width:640px){body{font-size:17px;line-height:1.65}.main-nav a,.mobile-nav a{min-height:44px;display:inline-flex;align-items:center}}
