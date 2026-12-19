@@ -119,32 +119,6 @@
           </div>
         </article>
       </div>
-      <div class="grid cols-3" style="margin-top:24px">
-        <article class="card">
-          <div class="card-thumb thumb-makeup"><img src="images/categories/makeup.jpg" alt="Woman having lip makeup applied — makeup and cosmetics ideas" loading="lazy" width="1200" height="800"><span class="thumb-label">Makeup &amp; Cosmetics</span></div>
-          <div class="card-body">
-            <span class="soon-badge">Coming Soon</span>
-            <h3>Makeup &amp; Cosmetics</h3>
-            <p>Everyday makeup looks, shade guides and product know-how — arriving soon on Laceia.</p>
-          </div>
-        </article>
-        <article class="card">
-          <div class="card-thumb thumb-jewelry"><img src="images/categories/jewelry.jpg" alt="Woman wearing an elegant gold necklace and bracelet — jewelry ideas" loading="lazy" width="1200" height="800"><span class="thumb-label">Jewelry &amp; Accessories</span></div>
-          <div class="card-body">
-            <span class="soon-badge">Coming Soon</span>
-            <h3>Jewelry &amp; Accessories</h3>
-            <p>The finishing touches: how to choose, layer and style the pieces that complete an outfit.</p>
-          </div>
-        </article>
-        <article class="card">
-          <div class="card-thumb thumb-perfume"><img src="images/categories/perfume.jpg" alt="Elegant perfume bottle with a rose — perfume and fragrance ideas" loading="lazy" width="1200" height="800"><span class="thumb-label">Perfume &amp; Fragrance</span></div>
-          <div class="card-body">
-            <span class="soon-badge">Coming Soon</span>
-            <h3>Perfume &amp; Fragrance</h3>
-            <p>Finding a signature scent, understanding fragrance families, and making perfume last.</p>
-          </div>
-        </article>
-      </div>
     </div>
   </section>
 
@@ -267,12 +241,16 @@
       <p class="eyebrow">The Laceia Letter</p>
       <h2>Seasonal style notes, once a week</h2>
       <p>Outfit ideas for the season ahead, gentle beauty routines and the occasional reader favourite — delivered every Sunday. No spam, ever.</p>
-      <form action="#" method="post" aria-label="Newsletter signup (coming soon)">
+      <form id="newsletterForm" action="mailto:rh2654115@gmail.com" method="post" enctype="text/plain" aria-label="Newsletter signup">
         <label class="sr-only" for="newsletterEmail" style="position:absolute;left:-9999px">Email address</label>
-        <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" autocomplete="email">
+        <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" autocomplete="email" required>
         <button class="btn btn-solid" type="submit">Join Free</button>
+        <label style="display:block;margin-top:12px;font-size:14px;text-align:left">
+          <input type="checkbox" id="newsletterConsent" required>
+          I agree to receive The Laceia Letter by email. I understand signup opens my email app to confirm, no address is stored on this website, and I can unsubscribe at any time. See our <a href="privacy.html">Privacy Policy</a>.
+        </label>
       </form>
-      <p class="fineprint">Our newsletter launches soon — signup opens shortly. We respect your privacy; see our <a href="privacy.html">Privacy Policy</a>.</p>
+      <p class="fineprint">One email a week, no spam. Your address is only used for the newsletter and never sold.</p>
     </div>
   </section>
 </main>
@@ -300,6 +278,8 @@
           <li><a href="privacy.html">Privacy Policy</a></li>
           <li><a href="terms.html">Terms &amp; Conditions</a></li>
           <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
         </ul>
       </div>
     </div>
@@ -319,6 +299,15 @@
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   }
+</script>
+
+<script>
+  document.getElementById('newsletterForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email=document.getElementById('newsletterEmail').value.trim();
+    var body='Please subscribe me to The Laceia Letter.\n\nEmail: '+email+'\nConsent: I agree to receive the newsletter and understand I can unsubscribe at any time.';
+    window.location.href='mailto:rh2654115@gmail.com?subject='+encodeURIComponent('Subscribe to The Laceia Letter')+'&body='+encodeURIComponent(body);
+  });
 </script>
 </body>
 </html>
