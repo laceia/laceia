@@ -386,3 +386,24 @@ section.block.tinted { background: var(--blush); border-block: 1px solid var(--l
 .about-visual img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 .about-visual::after { content:""; position:absolute; inset:0; background:linear-gradient(150deg, rgba(138,75,87,0.55), rgba(183,110,121,0.35)); }
 .about-visual span { z-index:1; }
+
+/* ---------- Improvement pass 2026-12-19: a11y, dropdown nav, pin save, search ---------- */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 18px;z-index:100;border-radius:0 0 10px 0}
+.skip-link:focus{left:0;color:#fff}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.nav-group{position:relative;display:inline-block}
+.nav-drop{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(43,35,32,.14);padding:10px;min-width:220px;z-index:50}
+.nav-drop a{display:block;padding:9px 14px;border-radius:9px;white-space:nowrap}
+.nav-drop a:hover{background:var(--cream)}
+.nav-group:hover .nav-drop,.nav-group:focus-within .nav-drop{display:block}
+.pin-save{max-width:340px;margin:36px auto;text-align:center}
+.pin-save img{width:100%;height:auto;border-radius:18px;box-shadow:0 16px 38px rgba(43,35,32,.18)}
+.pin-save figcaption{margin-top:14px;font-size:15px;color:var(--ink-soft)}
+.pin-btn{display:inline-block;margin-left:6px;background:#b76e79;color:#fff!important;padding:9px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.pin-btn:hover{background:#9d5763;text-decoration:none}
+.search-box{display:flex;gap:12px;max-width:640px;margin:28px auto}
+.search-box input{flex:1;padding:14px 18px;border:1px solid var(--line);border-radius:999px;font:inherit;background:#fff;color:var(--ink)}
+.cat-intro{max-width:760px;margin:0 auto 8px}
+.cat-intro p{margin:0 0 16px}
+@media (max-width:640px){.pin-save{max-width:280px}.search-box{flex-direction:column}}
