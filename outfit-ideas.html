@@ -214,7 +214,7 @@
         <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <input type="hidden" name="locale" value="en">
         <input type="hidden" name="html_type" value="simple">
-        <label class="consent"><input type="checkbox" id="newsletterConsent" required><span>I agree to receive The Laceia Letter by email. My email address will be stored by Brevo, our newsletter provider, and a confirmation email will be sent to complete signup. I can unsubscribe at any time. See our <a href="privacy.html">Privacy Policy</a>.</span></label>
+        <label class="consent"><input type="checkbox" id="newsletterConsent" required><span>I agree to receive The Laceia Letter by email. My email address will be stored by Brevo, our newsletter provider, and I will be added to The Laceia Letter list straight away. I can unsubscribe at any time. See our <a href="privacy.html">Privacy Policy</a>.</span></label>
         <div class="fine">One letter a week · No spam, ever</div>
         <p class="form-status" id="newsletterStatus" role="status" aria-live="polite" hidden></p>
       </form>
@@ -275,8 +275,8 @@
     if(btn)btn.disabled=true;if(btnLabel)btnLabel.textContent='Subscribing…';
     var data=new FormData();data.append('EMAIL',email);data.append('email_address_check','');data.append('locale','en');data.append('html_type','simple');
     fetch(form.action,{method:'POST',mode:'no-cors',body:data}).then(function(){
-      show('Almost there — please check your inbox and tap the confirmation link to complete your subscription to The Laceia Letter.',true);
-      if(btnLabel)btnLabel.textContent='Check your inbox ✓';form.reset();
+      show('You’re in — welcome to The Laceia Letter. Your first letter will arrive with our next weekly edition.',true);
+      if(btnLabel)btnLabel.textContent='You’re in ✓';form.reset();
     }).catch(function(){
       show('Something went wrong and your subscription was not sent. Please check your connection and tap Subscribe again.',false);
       if(btn)btn.disabled=false;if(btnLabel)btnLabel.textContent='Subscribe';
