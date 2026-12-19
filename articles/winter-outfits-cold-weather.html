@@ -248,11 +248,14 @@
       <div class="kicker laceia-reveal">Join The Laceia Letter</div>
       <h2 class="laceia-reveal d1">Sign up to keep up<br>to date with <em>LACEIA</em></h2>
       <p class="lede laceia-reveal d2">Step into your own <i>elegance</i> — honest fashion, beauty and lifestyle stories, delivered with care and without the noise.</p>
-      <form id="newsletterForm" class="laceia-reveal d3" action="mailto:rh2654115@gmail.com" method="post" enctype="text/plain" aria-label="Newsletter signup">
+      <form id="newsletterForm" class="laceia-reveal d3" action="https://404fe65b.sibforms.com/serve/MUIFAMZLcM9dwhIC8EE9ErbD_5ICexF7_JM0bt0pQOvAvJ9cqy_EdHhqnrWJRcYiiH-So2c3pNZjgoLnKHkuUQma81Fm6RW_yM8wAfumxWSh2D498MEFmOQ-NQTlyaksF7kCsLb9-JnCmF2Zu_SWOtlGaijWC5-l9r6XukSIfJFdL9mOLCNC3BPVS-WVIaJDg8soJy7iOJyPGR00jQ==" method="post" aria-label="Newsletter signup">
         <label class="field" for="newsletterEmail">Email Address</label>
-        <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" autocomplete="email" required>
+        <input type="email" id="newsletterEmail" name="EMAIL" placeholder="Your email address" autocomplete="email" required>
         <button type="submit"><span>Subscribe</span></button>
-        <label class="consent"><input type="checkbox" id="newsletterConsent" required><span>I agree to receive The Laceia Letter by email. I understand signup opens my email app to confirm, no address is stored on this website, and I can unsubscribe at any time. See our <a href="../privacy.html">Privacy Policy</a>.</span></label>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <input type="hidden" name="locale" value="en">
+        <input type="hidden" name="html_type" value="simple">
+        <label class="consent"><input type="checkbox" id="newsletterConsent" required><span>I agree to receive The Laceia Letter by email. My email address will be stored by Brevo, our newsletter provider, and a confirmation email will be sent to complete signup. I can unsubscribe at any time. See our <a href="../privacy.html">Privacy Policy</a>.</span></label>
         <div class="fine">One letter a week · No spam, ever</div>
         <p class="form-status" id="newsletterStatus" role="status" aria-live="polite" hidden></p>
       </form>
@@ -309,11 +312,16 @@
     function show(msg,ok){if(!status)return;status.hidden=false;status.className='form-status '+(ok?'is-success':'is-error');status.innerHTML=msg;status.scrollIntoView({behavior:'smooth',block:'nearest'});}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){show('Please enter a valid email address, then tap Subscribe again.',false);if(emailEl)emailEl.focus();return;}
     if(consentEl&&!consentEl.checked){show('Please tick the consent box so we may email you The Laceia Letter.',false);consentEl.focus();return;}
-    var body='Please subscribe me to The Laceia Letter.\n\nEmail: '+email+'\nConsent: I agree to receive the newsletter and understand I can unsubscribe at any time.';
-    var href='mailto:rh2654115@gmail.com?subject='+encodeURIComponent('Subscribe to The Laceia Letter')+'&body='+encodeURIComponent(body);
-    show('Thank you — your email app should now open with your subscription ready to send. Just press Send there to confirm. If nothing opened, <a href="'+href+'">tap here to open your email app</a>, or write to <a href="mailto:rh2654115@gmail.com">rh2654115@gmail.com</a>.',true);
-    var btn=form.querySelector('button[type="submit"] span');if(btn)btn.textContent='Opening your email app…';
-    setTimeout(function(){window.location.href=href;},350);
+    var btn=form.querySelector('button[type="submit"]'),btnLabel=btn?btn.querySelector('span'):null;
+    if(btn)btn.disabled=true;if(btnLabel)btnLabel.textContent='Subscribing…';
+    var data=new FormData();data.append('EMAIL',email);data.append('email_address_check','');data.append('locale','en');data.append('html_type','simple');
+    fetch(form.action,{method:'POST',mode:'no-cors',body:data}).then(function(){
+      show('Almost there — please check your inbox and tap the confirmation link to complete your subscription to The Laceia Letter.',true);
+      if(btnLabel)btnLabel.textContent='Check your inbox ✓';form.reset();
+    }).catch(function(){
+      show('Something went wrong and your subscription was not sent. Please check your connection and tap Subscribe again.',false);
+      if(btn)btn.disabled=false;if(btnLabel)btnLabel.textContent='Subscribe';
+    });
   });}
 })();
 </script>
