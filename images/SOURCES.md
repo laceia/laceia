@@ -26,11 +26,11 @@ previous unverifiable files at the same URLs. Vertical Pin images in
 | images/categories/makeup.jpg | https://www.pexels.com/photo/457701/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (record) |
 | images/categories/jewelry.jpg | https://www.pexels.com/photo/1454171/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (record) |
 | images/categories/perfume.jpg | https://www.pexels.com/photo/1190829/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (record) |
-| images/categories/nails.jpg | https://www.pexels.com/photo/woman-with-pink-manicure-939834/ | Valeria Boltneva | Pexels License | Verified |
+| images/categories/nails.jpg | AI-generated original for Laceia (Option A, 2026-12-19, approved by Rifat; source design-concepts/nails-options/option-a-burgundy-chrome.jpg) | Muse image generation | AI-generated, free to use on Laceia | Verified (crop/resize 1200×800) |
 | images/categories/hair-color.jpg | https://www.pexels.com/photo/blonde-woman-with-elegant-hairstyle-9479711/ | Анастасия Триббиани | Pexels License | Verified |
 | images/articles/blush-makeup-ideas.jpg | https://www.pexels.com/photo/457701/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (same original as category image) |
 | images/pins/blush-makeup-ideas-pin.jpg | https://www.pexels.com/photo/457701/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (composite crop + title) |
-| images/articles/chrome-cat-eye-nails.jpg | https://www.pexels.com/photo/woman-with-pink-manicure-939834/ | Valeria Boltneva | Pexels License | Verified (same original as category image) |
+| images/articles/chrome-cat-eye-nails.jpg | AI-generated original for Laceia (Option A, 2026-12-19, approved by Rifat; source design-concepts/nails-options/option-a-burgundy-chrome.jpg) | Muse image generation | AI-generated, free to use on Laceia | Verified (crop/resize 1200×800, same original as category image) |
 | images/pins/chrome-cat-eye-nails-pin.jpg | https://www.pexels.com/photo/woman-with-pink-manicure-939834/ | Valeria Boltneva | Pexels License | Verified (composite crop + title) |
 | images/articles/perfume-layering-signature-scent.jpg | https://www.pexels.com/photo/1190829/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (same original as category image) |
 | images/pins/perfume-layering-signature-scent-pin.jpg | https://www.pexels.com/photo/1190829/ | Pexels (per pins/v2/SOURCES.md record) | Pexels License | Verified (composite crop + title) |
