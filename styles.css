@@ -567,3 +567,17 @@ p,li{text-wrap:pretty}
 img{max-width:100%;height:auto}
 a,button{-webkit-tap-highlight-color:transparent}
 @media (max-width:640px){body{font-size:17px;line-height:1.65}.main-nav a,.mobile-nav a{min-height:44px;display:inline-flex;align-items:center}}
+
+/* mobile subscribe readability fix 2026-12-19 */
+.laceia-subscribe,.laceia-subscribe *{box-sizing:border-box}
+@media(max-width:820px){
+ .laceia-subscribe img.bg{object-position:50% 18%;filter:blur(2px) brightness(.72);transform:scale(1.08)}
+ .laceia-subscribe::before{background:linear-gradient(0deg,rgba(20,12,8,.94) 0%,rgba(20,12,8,.86) 58%,rgba(20,12,8,.45) 100%)}
+ .laceia-subscribe-inner{padding:56px 22px 48px;width:100%}
+ .laceia-subscribe-box{max-width:100%;background:rgba(24,15,10,.55);backdrop-filter:blur(6px);padding:28px 22px;border:1px solid rgba(232,207,159,.22)}
+ .laceia-subscribe-box .lede{max-width:100%}
+ .laceia-subscribe-box input[type=email],.laceia-subscribe-box button{width:100%;max-width:100%}
+ .laceia-subscribe-box .consent{flex-wrap:nowrap;overflow-wrap:break-word;word-break:normal}
+ .laceia-subscribe-box .consent span{min-width:0}
+ .laceia-subscribe .frame{inset:10px}
+}
