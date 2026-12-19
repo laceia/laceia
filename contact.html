@@ -52,10 +52,10 @@
     <p class="breadcrumb"><a href="index.html">Home</a> · Contact Us</p>
     <h1>Contact Us</h1>
     <p>Questions about an article, a topic you would love us to cover, a correction, or a partnership enquiry — we would love to hear from you.</p>
-    <p><strong>Email:</strong> hello@laceia.com (coming soon)</p>
-    <p>Our contact form is being set up. In the meantime, this page shows how it will work once it opens — please check back shortly, or reach us through our social channels as they launch.</p>
+    <p><strong>Email:</strong> <a href="mailto:rh2654115@gmail.com">rh2654115@gmail.com</a></p>
+    <p>Use the form below and it will open your own email app with your message ready to send — nothing is stored on this website. Prefer to write directly? Email us at the address above.</p>
 
-    <form class="contact-form" action="#" method="post" aria-label="Contact form (coming soon)">
+    <form class="contact-form" id="contactForm" action="mailto:rh2654115@gmail.com" method="post" enctype="text/plain" aria-label="Contact form">
       <div>
         <label for="contactName">Your name</label>
         <input type="text" id="contactName" name="name" autocomplete="name" placeholder="Jane Smith">
@@ -74,7 +74,7 @@
       </div>
       <button class="btn btn-solid" type="submit">Send Message</button>
     </form>
-    <p style="margin-top:18px; font-size:14px; color:var(--ink-soft)">We read every message and aim to reply within a few business days once the form is live. For how we handle your information, see our <a href="privacy.html">Privacy Policy</a>.</p>
+    <p style="margin-top:18px; font-size:14px; color:var(--ink-soft)">We read every message and aim to reply within a few business days. For how we handle your information, see our <a href="privacy.html">Privacy Policy</a>.</p>
   </div>
 </main>
 
@@ -101,6 +101,8 @@
           <li><a href="privacy.html">Privacy Policy</a></li>
           <li><a href="terms.html">Terms &amp; Conditions</a></li>
           <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
         </ul>
       </div>
     </div>
@@ -120,6 +122,18 @@
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   }
+</script>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name=document.getElementById('contactName').value.trim();
+    var email=document.getElementById('contactEmail').value.trim();
+    var subject=document.getElementById('contactSubject').value.trim()||'Message from Laceia reader';
+    var message=document.getElementById('contactMessage').value.trim();
+    var body='Name: '+name+'\nEmail: '+email+'\n\n'+message;
+    window.location.href='mailto:rh2654115@gmail.com?subject='+encodeURIComponent('[Laceia] '+subject)+'&body='+encodeURIComponent(body);
+  });
 </script>
 </body>
 </html>
