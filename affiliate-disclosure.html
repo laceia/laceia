@@ -100,6 +100,7 @@
         <button type="submit"><span>Subscribe</span></button>
         <label class="consent"><input type="checkbox" id="newsletterConsent" required><span>I agree to receive The Laceia Letter by email. I understand signup opens my email app to confirm, no address is stored on this website, and I can unsubscribe at any time. See our <a href="privacy.html">Privacy Policy</a>.</span></label>
         <div class="fine">One letter a week · No spam, ever</div>
+        <p class="form-status" id="newsletterStatus" role="status" aria-live="polite" hidden></p>
       </form>
     </div>
   </div>
@@ -148,7 +149,18 @@
   if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});}
   else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12});els.forEach(function(e){io.observe(e)});}
   var form=document.getElementById('newsletterForm');
-  if(form&&!form.dataset.bound){form.dataset.bound='1';form.addEventListener('submit',function(e){e.preventDefault();var email=document.getElementById('newsletterEmail').value.trim();var body='Please subscribe me to The Laceia Letter.\n\nEmail: '+email+'\nConsent: I agree to receive the newsletter and understand I can unsubscribe at any time.';window.location.href='mailto:rh2654115@gmail.com?subject='+encodeURIComponent('Subscribe to The Laceia Letter')+'&body='+encodeURIComponent(body);});}
+  if(form&&!form.dataset.bound){form.dataset.bound='1';form.setAttribute('novalidate','');form.addEventListener('submit',function(e){e.preventDefault();
+    var emailEl=document.getElementById('newsletterEmail'),consentEl=document.getElementById('newsletterConsent'),status=document.getElementById('newsletterStatus');
+    var email=emailEl?emailEl.value.trim():'';
+    function show(msg,ok){if(!status)return;status.hidden=false;status.className='form-status '+(ok?'is-success':'is-error');status.innerHTML=msg;status.scrollIntoView({behavior:'smooth',block:'nearest'});}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){show('Please enter a valid email address, then tap Subscribe again.',false);if(emailEl)emailEl.focus();return;}
+    if(consentEl&&!consentEl.checked){show('Please tick the consent box so we may email you The Laceia Letter.',false);consentEl.focus();return;}
+    var body='Please subscribe me to The Laceia Letter.\n\nEmail: '+email+'\nConsent: I agree to receive the newsletter and understand I can unsubscribe at any time.';
+    var href='mailto:rh2654115@gmail.com?subject='+encodeURIComponent('Subscribe to The Laceia Letter')+'&body='+encodeURIComponent(body);
+    show('Thank you — your email app should now open with your subscription ready to send. Just press Send there to confirm. If nothing opened, <a href="'+href+'">tap here to open your email app</a>, or write to <a href="mailto:rh2654115@gmail.com">rh2654115@gmail.com</a>.',true);
+    var btn=form.querySelector('button[type="submit"] span');if(btn)btn.textContent='Opening your email app…';
+    setTimeout(function(){window.location.href=href;},350);
+  });}
 })();
 </script>
 </body>
