@@ -23,6 +23,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#2b1d16">
+<meta property="og:locale" content="en_US">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -72,7 +76,7 @@
       var q=document.getElementById('q'),res=document.getElementById('results'),cnt=document.getElementById('count');
       function render(list){
         cnt.textContent=list.length+' guide'+(list.length===1?'':'s')+' found';
-        res.innerHTML=list.map(function(a){return '<article class="card"><a href="'+a.u+'"><div class="card-thumb"><img src="'+a.img+'" alt="" loading="lazy" width="1200" height="800"><span class="thumb-label">'+a.c+'</span></div></a><div class="card-body"><span class="card-cat">'+a.c+'</span><h3><a href="'+a.u+'">'+a.t+'</a></h3><p>'+a.d+'</p><a class="read-more" href="'+a.u+'">Read →</a></div></article>';}).join('')||'<p style="text-align:center">No guides match yet — try “winter”, “skincare” or “hairstyles”.</p>';
+        res.innerHTML=list.map(function(a){return '<article class="card"><a href="'+a.u+'"><div class="card-thumb"><img decoding="async" src="'+a.img+'" alt="" loading="lazy" width="1200" height="800"><span class="thumb-label">'+a.c+'</span></div></a><div class="card-body"><span class="card-cat">'+a.c+'</span><h3><a href="'+a.u+'">'+a.t+'</a></h3><p>'+a.d+'</p><a class="read-more" href="'+a.u+'">Read →</a></div></article>';}).join('')||'<p style="text-align:center">No guides match yet — try “winter”, “skincare” or “hairstyles”.</p>';
       }
       render(DATA);
       q.addEventListener('input',function(){var v=q.value.toLowerCase().trim();render(DATA.filter(function(a){return (a.t+' '+a.d+' '+a.c).toLowerCase().indexOf(v)>-1;}));});
@@ -81,7 +85,7 @@
   </section>
 </main>
 <section class="laceia-subscribe" aria-label="Subscribe to the Laceia newsletter">
-  <img class="bg" src="images/articles/winter-wedding-guest-outfits.jpg" alt="Woman in an elegant evening gown" loading="lazy" width="1200" height="800">
+  <img decoding="async" class="bg" src="images/articles/winter-wedding-guest-outfits.jpg" alt="Woman in an elegant evening gown" loading="lazy" width="1200" height="800">
   <div class="frame" aria-hidden="true"></div>
   <div class="laceia-subscribe-inner">
     <div class="laceia-subscribe-box">
