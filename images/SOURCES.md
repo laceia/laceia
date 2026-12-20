@@ -39,8 +39,8 @@ previous unverifiable files at the same URLs. Vertical Pin images in
 | images/og-default.jpg | https://www.pexels.com/photo/elegant-woman-in-evening-gown-with-lights-34362955/ | Andrea Prochilo | Pexels License | Verified |
 | images/pins/*-pin.jpg (13 original) | Same originals as matching article rows above | Same as article rows | Pexels License | Verified |
 
-| images/articles/winter-date-night-outfits.jpg | AI-generated original for Laceia (photorealistic, 2026-12-20; source design-concepts/date-night/) | Muse image generation | AI-generated, free to use on Laceia | Verified (crop/resize 1200×800) |
-| images/pins/winter-date-night-outfits-pin.jpg | AI-generated original for Laceia (photorealistic, 2026-12-20; source design-concepts/date-night/) | Muse image generation | AI-generated, free to use on Laceia | Verified (1000×1500 Pin composite: full-bleed + LACEIA masthead + headline) |
+| images/articles/winter-date-night-outfits.jpg | Real photo: woman in cream coat under festive lights, Pexels photo 19692017 (https://images.pexels.com/photos/19692017/pexels-photo-19692017.jpeg), replaced AI image 2026-12-20 after Rifat flagged AI look | Pexels (photographer not verified in search) | Pexels License (free to use) | Verified (crop/resize 1200×800) |
+| images/pins/winter-date-night-outfits-pin.jpg | Real photo: woman in cream coat under festive lights, Pexels photo 19692017 (https://images.pexels.com/photos/19692017/pexels-photo-19692017.jpeg), replaced AI image 2026-12-20 after Rifat flagged AI look | Pexels (photographer not verified in search) | Pexels License (free to use) | Verified (1000×1500 Pin composite: crop + LACEIA masthead + headline) |
 
 Note: Pexels License does not allow selling unaltered copies of photos or implying
 endorsement by the people/brands pictured. Laceia uses cropped/composited versions
