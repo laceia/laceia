@@ -45,3 +45,12 @@ previous unverifiable files at the same URLs. Vertical Pin images in
 Note: Pexels License does not allow selling unaltered copies of photos or implying
 endorsement by the people/brands pictured. Laceia uses cropped/composited versions
 to illustrate editorial guides, which is within the license.
+
+Glam audit replacements 2026-12-20 (AdSense-safe, fully clothed elegant editorial, Pexels License):
+- cherry-cola-copper-hair-colour: https://www.pexels.com/photo/elegant-portrait-of-young-woman-with-red-hair-29758811/ by _brunovisual
+- new-years-eve-outfits: https://www.pexels.com/photo/a-woman-in-a-red-dress-with-long-hair-14742014/ by Connor Scott McManus
+- sweater-dress-outfit-ideas: https://www.pexels.com/photo/photo-of-a-woman-3189022/ by Dellon Thomas
+- winter-capsule-wardrobe: https://www.pexels.com/photo/selective-focus-photography-woman-wearing-gray-coat-standing-near-building-1381553/ by EVG Kowalievska
+- winter-outfits-cold-weather: https://www.pexels.com/photo/elegant-winter-fashion-in-new-york-city-30626758/ by Following NYC
+- winter-wedding-guest-outfits: https://www.pexels.com/photo/a-woman-in-a-red-dress-in-a-vestibule-18772254/ by Juliano Astc
+Pin composites derived from same originals. Category hair-color same as cherry-cola.
