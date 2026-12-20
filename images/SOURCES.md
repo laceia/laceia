@@ -54,3 +54,7 @@ Glam audit replacements 2026-12-20 (AdSense-safe, fully clothed elegant editoria
 - winter-outfits-cold-weather: https://www.pexels.com/photo/elegant-winter-fashion-in-new-york-city-30626758/ by Following NYC
 - winter-wedding-guest-outfits: https://www.pexels.com/photo/a-woman-in-a-red-dress-in-a-vestibule-18772254/ by Juliano Astc
 Pin composites derived from same originals. Category hair-color same as cherry-cola.
+
+Burgundy Nails 2026-12-20 (real photo, Pexels License):
+- images/articles/burgundy-nails.jpg: 'Elegant Manicure with Dark Red Polish in Dubai' by Casa Rio Beauty Salon, https://www.pexels.com/photo/elegant-manicure-with-dark-red-polish-in-dubai-41062000/ (crop/resize 1200x800)
+- images/pins/burgundy-nails-pin.jpg: same original, 1000x1500 Pin composite (crop + LACEIA masthead + headline)
