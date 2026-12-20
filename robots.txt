@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Temporary GitHub Pages base — switch to https://laceia.com/sitemap.xml when the custom domain is live.
-Sitemap: https://rifat2654.github.io/laceia/sitemap.xml
+Sitemap: https://laceia.github.io/laceia/sitemap.xml
