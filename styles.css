@@ -136,3 +136,10 @@
 .laceia-footer-base{max-width:1180px;margin-top:22px;padding:18px 0 26px}
 @media(max-width:900px){.laceia-footer{padding:48px 32px 0}.laceia-footer-cols{gap:34px}}
 @media(max-width:820px){.laceia-footer{padding:44px 24px 0}.laceia-footer-cols{gap:28px 22px}.laceia-giant{margin-top:34px}.laceia-giant .word{font-size:clamp(58px,16.5vw,104px)}.laceia-footer-base{margin-top:18px;padding:16px 0 24px}}
+
+/* Brand-colour social icons v2 — larger and clearly visible */
+.laceia-social a{width:46px;height:46px;background:#fff;border:1.5px solid rgba(185,151,91,.85);box-shadow:0 4px 14px rgba(90,40,50,.12)}
+.laceia-social a svg{width:22px;height:22px;display:block;fill:currentColor}
+.laceia-social a:nth-child(1){color:#E60023}.laceia-social a:nth-child(2){color:#E1306C}.laceia-social a:nth-child(3){color:#111111}.laceia-social a:nth-child(4){color:#FF0000}.laceia-social a:nth-child(5){color:#9146FF}.laceia-social a:nth-child(6){color:#FF6719}.laceia-social a:nth-child(7){color:#001935}
+.laceia-social a:hover{background:#5a1f2b;border-color:#5a1f2b;color:#ffffff}
+@media(max-width:560px){.laceia-social a{width:44px;height:44px}}
