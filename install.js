@@ -1,12 +1,12 @@
 /* Laceia install pill v2 — approved 2026-12-22.
    Shows only when the browser offers installation (beforeinstallprompt),
    or on iOS Safari (manual Add to Home Screen). Never in standalone/installed
-   mode. Close snoozes for 7 days. */
+   mode. Close snoozes for 1 day. */
 (function () {
   'use strict';
   var SNOOZE_KEY = 'laceia-install-snooze-until';
   var INSTALLED_KEY = 'laceia-installed';
-  var SNOOZE_DAYS = 7;
+  var SNOOZE_DAYS = 1;
   var deferredPrompt = null;
   var pill = null;
 
