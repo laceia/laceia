@@ -253,3 +253,27 @@ body{padding-bottom:0}
 @media (max-width:360px){
   .mobilebar{font-size:9.5px;letter-spacing:.05em}
 }
+
+/* Newsletter background image visible on mobile/tablet 2026-12-22 — desktop already shows it; mobile overlay was too dark + blurred */
+@media (max-width:1024px){
+  .laceia-subscribe{min-height:0;align-items:stretch}
+  .laceia-subscribe img.bg{object-position:62% 16%;filter:none;transform:none;opacity:1}
+  .laceia-subscribe::before{background:linear-gradient(0deg,rgba(20,12,8,.93) 0%,rgba(20,12,8,.84) 46%,rgba(20,12,8,.52) 68%,rgba(20,12,8,.16) 86%,rgba(20,12,8,.05) 100%)}
+  .laceia-subscribe-inner{padding:34svh 30px 56px}
+  .laceia-subscribe-box{max-width:560px;background:rgba(24,15,10,.38);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);padding:30px 26px;border:1px solid rgba(232,207,159,.26);text-shadow:0 1px 12px rgba(0,0,0,.45)}
+  .laceia-subscribe-box input[type=email]{background:rgba(20,12,8,.55)}
+}
+@media (max-width:767px){
+  .laceia-subscribe img.bg{object-position:58% 12%}
+  .laceia-subscribe::before{background:linear-gradient(0deg,rgba(20,12,8,.94) 0%,rgba(20,12,8,.86) 50%,rgba(20,12,8,.50) 72%,rgba(20,12,8,.14) 88%,rgba(20,12,8,.04) 100%)}
+  .laceia-subscribe-inner{padding:30svh 18px 44px}
+  .laceia-subscribe-box{max-width:100%;padding:26px 20px}
+}
+@media (max-width:1024px){
+  .laceia-subscribe img.bg{height:min(56%,600px);bottom:auto;object-position:50% 18%;-webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 26%,#000 100%);mask-image:linear-gradient(0deg,transparent 0%,#000 26%,#000 100%)}
+  .laceia-subscribe::before{background:linear-gradient(0deg,rgba(20,12,8,.96) 0%,rgba(20,12,8,.90) 42%,rgba(20,12,8,.42) 66%,rgba(20,12,8,.08) 84%,rgba(20,12,8,.02) 100%)}
+}
+@media (max-width:767px){
+  .laceia-subscribe img.bg{height:min(46%,480px);object-position:50% 14%}
+  .laceia-subscribe-inner{padding-top:27svh}
+}
