@@ -58,10 +58,10 @@
     <p class="breadcrumb"><a href="index.html">Home</a> · Contact Us</p>
     <h1>Contact Us</h1>
     <p>Questions about an article, a topic you would love us to cover, a correction, or a partnership enquiry — we would love to hear from you.</p>
-    <p><strong>Email:</strong> <a href="mailto:rh2654115@gmail.com">rh2654115@gmail.com</a></p>
+    <p><strong>Email:</strong> <a href="mailto:thelaceia@gmail.com">thelaceia@gmail.com</a></p>
     <p>Use the form below and it will open your own email app with your message ready to send — nothing is stored on this website. Prefer to write directly? Email us at the address above.</p>
 
-    <form class="contact-form" id="contactForm" action="mailto:rh2654115@gmail.com" method="post" enctype="text/plain" aria-label="Contact form">
+    <form class="contact-form" id="contactForm" action="mailto:thelaceia@gmail.com" method="post" enctype="text/plain" aria-label="Contact form">
       <div>
         <label for="contactName">Your name</label>
         <input type="text" id="contactName" name="name" autocomplete="name" placeholder="Jane Smith">
@@ -153,8 +153,8 @@
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){show('Please enter a valid email address so we can reply.',false);document.getElementById('contactEmail').focus();return;}
     if(!message){show('Please write your message.',false);document.getElementById('contactMessage').focus();return;}
     var body='Name: '+name+'\nEmail: '+email+'\n\n'+message;
-    var href='mailto:rh2654115@gmail.com?subject='+encodeURIComponent('[Laceia] '+subject)+'&body='+encodeURIComponent(body);
-    show('Thank you — your email app should now open with your message ready to send. Just press Send there. If nothing opened, <a href="'+href+'">tap here to open your email app</a>, or write to <a href="mailto:rh2654115@gmail.com">rh2654115@gmail.com</a>.',true);
+    var href='mailto:thelaceia@gmail.com?subject='+encodeURIComponent('[Laceia] '+subject)+'&body='+encodeURIComponent(body);
+    show('Thank you — your email app should now open with your message ready to send. Just press Send there. If nothing opened, <a href="'+href+'">tap here to open your email app</a>, or write to <a href="mailto:thelaceia@gmail.com">thelaceia@gmail.com</a>.',true);
     setTimeout(function(){window.location.href=href;},350);
   });}
 </script>
