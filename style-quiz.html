@@ -192,6 +192,11 @@ body:before{content:"";position:fixed;inset:-25%;z-index:0;pointer-events:none;b
  .ambient{display:none!important}
  .opt,.gift button,.read{transition:none!important}
 }
+
+/* Hero framing fix: never crop head/face */
+.hero-media{background:#2e0a14}
+.hero img{width:100%;height:auto;max-height:78vh;object-fit:contain;object-position:top center;background:#2e0a14}
+@media(max-width:420px){.hero img{height:auto;max-height:72vh;object-fit:contain;object-position:top center}}
 </style></head>
 <body><div class="ambient" id="ambient" aria-hidden="true"></div><main class="wrap">
 <header class="hero"><div class="hero-media"><img id="hero-img" alt="Laceia fashion host"><div class="particles" id="particles" aria-hidden="true"></div><div class="shine" aria-hidden="true"></div><div class="glare" aria-hidden="true"></div><span class="chip3d a">Laceia</span><span class="chip3d b">Style Quiz</span></div><div class="hero-txt"><div class="brand">Laceia</div><div class="rule"></div>
