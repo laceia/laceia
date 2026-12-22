@@ -112,3 +112,11 @@
 .about-visual::before{display:none}
 .about-visual::after{background:linear-gradient(to top,rgba(36,10,20,.68),transparent 52%),linear-gradient(90deg,rgba(36,10,20,.34),transparent 55%)}
 .about-visual span{text-align:left;padding:28px 30px;text-shadow:0 2px 16px rgba(0,0,0,.55)}
+/* Real brand social icons — light motion */
+.laceia-social a{animation:laceiaFloat 3.6s ease-in-out infinite}
+.laceia-social a:nth-child(2){animation-delay:.25s}.laceia-social a:nth-child(3){animation-delay:.5s}.laceia-social a:nth-child(4){animation-delay:.75s}.laceia-social a:nth-child(5){animation-delay:1s}.laceia-social a:nth-child(6){animation-delay:1.25s}.laceia-social a:nth-child(7){animation-delay:1.5s}
+.laceia-social a svg{transition:transform .25s ease}
+.laceia-social a:hover{animation-play-state:paused;transform:translateY(-4px)}
+.laceia-social a:hover svg{transform:scale(1.14)}
+@keyframes laceiaFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.laceia-social a{animation:none}}
