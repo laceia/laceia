@@ -106,3 +106,9 @@
 .lead-magnet-badge{margin:14px 0 10px}
 .lead-magnet-form-card{border-radius:18px}
 @media(max-width:720px){.lead-magnet-cover-wrap{max-width:250px;transform:rotate(-.6deg)}}
+/* About Laceia photo — face clear, quote bottom-left */
+.about-visual{align-items:flex-end;justify-content:flex-start}
+.about-visual img{object-position:58% 28%}
+.about-visual::before{display:none}
+.about-visual::after{background:linear-gradient(to top,rgba(36,10,20,.68),transparent 52%),linear-gradient(90deg,rgba(36,10,20,.34),transparent 55%)}
+.about-visual span{text-align:left;padding:28px 30px;text-shadow:0 2px 16px rgba(0,0,0,.55)}
