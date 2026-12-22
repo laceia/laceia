@@ -5,3 +5,24 @@
 .laceia-social a:hover{background:#b76e79;border-color:#b76e79;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(183,110,121,.28)}
 .laceia-social a:focus-visible{outline:2px solid #b76e79;outline-offset:3px}
 @media (max-width:560px){.laceia-social{gap:8px}.laceia-social a{width:40px;height:40px}}
+
+/* Lead magnet — 7-Day Winter Outfit Planner */
+.lead-magnet{background:linear-gradient(160deg,#fdf1ec,#f6e7e4 55%,#efe0d2);border-block:1px solid #c9ae7c;padding:72px 20px}
+.lead-magnet-inner{max-width:980px;margin:0 auto;display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:center}
+.lead-magnet-cover{width:100%;height:auto;box-shadow:0 24px 50px rgba(43,33,28,.28);transform:rotate(-2deg)}
+.lead-magnet-kicker{font-size:11px;font-weight:700;letter-spacing:.38em;text-transform:uppercase;color:#9a5560;margin:0 0 14px}
+.lead-magnet-copy h2{font-family:var(--serif,'Playfair Display',serif);font-weight:600;font-size:clamp(32px,4.5vw,50px);line-height:1.1;margin:0 0 16px;color:#2b211c}
+.lead-magnet-copy h2 em{font-family:'Cormorant Garamond',serif;font-style:italic;color:#b08d3e}
+.lead-magnet-copy>p{color:#55463b;font-size:16.5px;line-height:1.8;max-width:52ch;margin:0 0 26px}
+.lead-magnet-field{display:block;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#8a7b6e;margin-bottom:10px}
+.lead-magnet-form input[type=email]{width:100%;max-width:480px;background:#fffdf8;border:1px solid #c9ae7c;color:#2b211c;padding:16px 18px;font-family:inherit;font-size:15px;outline:none;border-radius:0}
+.lead-magnet-form input[type=email]:focus{border-color:#b08d3e;box-shadow:0 0 0 1px rgba(176,141,62,.45)}
+.lead-magnet-consent{display:flex;gap:11px;align-items:flex-start;margin-top:18px;font-size:12.5px;line-height:1.7;color:#55463b;max-width:520px;cursor:pointer}
+.lead-magnet-consent input{margin-top:3px;accent-color:#b9975b;width:15px;height:15px;flex:none;cursor:pointer}
+.lead-magnet-consent a{color:#9a5560;text-decoration:underline;text-underline-offset:3px}
+.lead-magnet-form button{margin-top:18px;background:#2b211c;color:#fffdf8;border:none;cursor:pointer;padding:17px 34px;font-family:inherit;font-size:11.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;transition:background .3s}
+.lead-magnet-form button:hover{background:#b08d3e}
+.lead-magnet-form button:disabled{opacity:.6;cursor:default}
+.lead-magnet-fine{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8a7b6e;margin:16px 0 0}
+.lead-magnet-status{max-width:520px}
+@media(max-width:720px){.lead-magnet{padding:52px 20px}.lead-magnet-inner{grid-template-columns:1fr;gap:30px;text-align:center}.lead-magnet-cover{max-width:210px;margin:0 auto}.lead-magnet-copy>p{margin-inline:auto}.lead-magnet-form input[type=email]{max-width:100%}.lead-magnet-consent{text-align:left;margin-inline:auto}.lead-magnet-form button{width:100%}}
