@@ -1,11 +1,15 @@
-/* Laceia install pill v2 — approved 2026-12-22.
-   Shows only when the browser offers installation (beforeinstallprompt),
-   or on iOS Safari (manual Add to Home Screen). Never in standalone/installed
-   mode. Close snoozes for 1 day. */
+/* Laceia install pill v3 — approved shape 2026-12-22, uninstall fix prepared
+   2026-12-22 night. Shows only when the browser offers installation
+   (beforeinstallprompt), or on iOS Safari (manual Add to Home Screen).
+   Never in standalone mode or when an installed related app is detected.
+   No permanent 'installed' flag is stored: if the visitor uninstalls,
+   the pill can return (subject to the browser offering install again).
+   Closing or declining snoozes for 1 day (Rifat's choice). */
 (function () {
   'use strict';
   var SNOOZE_KEY = 'laceia-install-snooze-until';
-  var INSTALLED_KEY = 'laceia-installed';
+  var OLD_INSTALLED_KEY = 'laceia-installed';
+  var installedThisSession = false;
   var SNOOZE_DAYS = 1;
   var deferredPrompt = null;
   var pill = null;
@@ -15,6 +19,10 @@
       if (value === undefined) return window.localStorage.getItem(key);
       window.localStorage.setItem(key, value);
     } catch (e) { return null; }
+  }
+
+  function removeKey(key) {
+    try { window.localStorage.removeItem(key); } catch (e) { /* ignore */ }
   }
 
   function isStandalone() {
@@ -55,7 +63,7 @@
   }
 
   function show() {
-    if (pill || isStandalone() || isSnoozed() || store(INSTALLED_KEY) === '1') return;
+    if (pill || installedThisSession || isStandalone() || isSnoozed()) return;
     if (!document.body) return;
 
     pill = document.createElement('div');
@@ -89,12 +97,12 @@
         deferredPrompt.userChoice.then(function (choice) {
           deferredPrompt = null;
           if (choice && choice.outcome === 'accepted') {
-            store(INSTALLED_KEY, '1');
+            installedThisSession = true;
             hide();
           } else {
-            snooze(3);
+            snooze(SNOOZE_DAYS);
           }
-        }).catch(function () { snooze(3); });
+        }).catch(function () { snooze(SNOOZE_DAYS); });
       } else if (isIOSSafari()) {
         sub.textContent = 'Tap Share, then “Add to Home Screen”';
         installBtn.textContent = 'Got it';
@@ -121,8 +129,11 @@
     });
   }
 
+  /* Clear the old permanent flag so visitors who installed and later
+     uninstalled are not blocked forever. */
+  removeKey(OLD_INSTALLED_KEY);
+
   if (isStandalone()) {
-    store(INSTALLED_KEY, '1');
     return;
   }
 
@@ -133,7 +144,7 @@
   });
 
   window.addEventListener('appinstalled', function () {
-    store(INSTALLED_KEY, '1');
+    installedThisSession = true;
     deferredPrompt = null;
     hide();
   });
@@ -141,14 +152,14 @@
   if (window.navigator.getInstalledRelatedApps) {
     window.navigator.getInstalledRelatedApps().then(function (apps) {
       if (apps && apps.length) {
-        store(INSTALLED_KEY, '1');
+        installedThisSession = true;
         hide();
       }
     }).catch(function () { /* not supported everywhere */ });
   }
 
   /* iOS Safari never fires beforeinstallprompt — offer manual instructions. */
-  if (isIOSSafari() && !isSnoozed() && store(INSTALLED_KEY) !== '1') {
+  if (isIOSSafari() && !isSnoozed()) {
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', function () {
         window.setTimeout(show, 1600);
