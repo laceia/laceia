@@ -292,18 +292,3 @@ body{padding-bottom:0}
 @media (max-width:420px){.laceia-install-pill{gap:10px;padding:10px 12px 10px 11px}.laceia-install-icon{width:46px;height:46px}.laceia-install-text strong{font-size:18px}.laceia-install-text span{font-size:12.5px}.laceia-install-btn{padding:11px 17px;font-size:14px}}
 @media (prefers-reduced-motion:reduce){.laceia-install-pill{transition:none}}
 
-/* Newsletter image fully visible above form on mobile/tablet 2026-12-22 — no heavy overlap */
-@media (max-width:1024px){
-  .laceia-subscribe{display:flex;flex-direction:column;align-items:stretch;min-height:0;background:#241c18}
-  .laceia-subscribe img.bg{position:relative;inset:auto;width:100%;height:clamp(380px,58vw,560px);object-fit:cover;object-position:50% 22%;filter:none;transform:none;opacity:1;-webkit-mask-image:none;mask-image:none;flex:0 0 auto}
-  .laceia-subscribe::before{display:none}
-  .laceia-subscribe-inner{position:relative;z-index:3;width:100%;padding:0 22px 52px;margin-top:-26px}
-  .laceia-subscribe-box{max-width:620px;margin:0 auto;background:rgba(28,19,14,.97);backdrop-filter:none;-webkit-backdrop-filter:none;padding:34px 28px;border:1px solid rgba(232,207,159,.34);box-shadow:0 24px 54px rgba(0,0,0,.38);text-shadow:none}
-  .laceia-subscribe-box input[type=email]{background:rgba(255,253,248,.06)}
-  .laceia-subscribe .credit{display:none}
-}
-@media (max-width:767px){
-  .laceia-subscribe img.bg{height:clamp(360px,112vw,470px);object-position:52% 18%}
-  .laceia-subscribe-inner{padding:0 16px 44px;margin-top:-22px}
-  .laceia-subscribe-box{max-width:100%;padding:30px 22px}
-}
