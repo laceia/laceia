@@ -58,3 +58,7 @@ Pin composites derived from same originals. Category hair-color same as cherry-c
 Burgundy Nails 2026-12-20 (real photo, Pexels License):
 - images/articles/burgundy-nails.jpg: 'Elegant Manicure with Dark Red Polish in Dubai' by Casa Rio Beauty Salon, https://www.pexels.com/photo/elegant-manicure-with-dark-red-polish-in-dubai-41062000/ (crop/resize 1200x800)
 - images/pins/burgundy-nails-pin.jpg: same original, 1000x1500 Pin composite (crop + LACEIA masthead + headline)
+
+Layered Bob Haircuts 2026-12-23 (real photo, Pexels License):
+- images/articles/layered-bob-haircuts.jpg: 'A Beautiful Woman in Black Shirt with Shoulder Length Hair' by Néo Rioux, https://www.pexels.com/photo/6364028/ (crop/resize 1200x800)
+- images/pins/layered-bob-haircuts-pin.jpg: same original, 1000x1500 Pin composite (full-bleed crop + LACEIA masthead + gold headline, no panel)
