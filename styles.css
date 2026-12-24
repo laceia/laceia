@@ -302,3 +302,18 @@ body{padding-bottom:0}
   .wrap-wide{width:min(1500px,calc(100% - 48px));max-width:calc(100% - 48px)}
   .grid.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
+
+/* Homepage mobile 2-column grid (approved demo 2026-12-24) — Explore by Category + Latest Articles only.
+   Mobile <=767px: 2 per row (was 1), compact card so it does not feel cramped: smaller title/padding,
+   long excerpt + meta hidden, category + title + link kept. Tablet 768-899px: 2, 900-1199px: 3, desktop >=1200px: 4 (above). */
+@media (max-width:767px){
+  .grid.cols-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .grid.cols-4 .card-body{padding:14px 14px 16px;gap:7px}
+  .grid.cols-4 .card h3{font-size:19px;line-height:1.25}
+  .grid.cols-4 .card p,.grid.cols-4 .card-meta{display:none}
+  .grid.cols-4 .card-cat{font-size:10px;letter-spacing:.18em}
+  .grid.cols-4 .read-more{font-size:11px;letter-spacing:.12em;margin-top:auto}
+  .grid.cols-4 .card-thumb{padding:12px}
+  .grid.cols-4 .thumb-label{font-size:17px}
+  .grid.cols-4 .card-num{font-size:34px;top:-16px;left:0}
+}
