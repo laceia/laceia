@@ -25,7 +25,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icon-v3-192.png">
 <meta name="theme-color" content="#2b1d16">
 <meta property="og:locale" content="en_US">
-<link rel="stylesheet" href="styles.css?v=20261222-newsrestore1">
+<link rel="stylesheet" href="styles.css?v=20261224-backarrow">
 <style>
 .about-kicker{letter-spacing:.28em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--rose-dark);text-align:center}
 .simple-wrap.about-wrap{width:min(880px,100% - 40px)}
@@ -76,7 +76,7 @@
 
 <main id="main">
   <div class="simple-wrap about-wrap">
-    <p class="breadcrumb"><a href="index.html">Home</a> · About</p>
+    <div class="back-row"><button class="back-arrow" type="button" aria-label="Back" title="Back" onclick="if(history.length>1){history.back()}else{location.href='index.html'}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><p class="breadcrumb"><a href="index.html">Home</a> · About</p>
     <p class="about-kicker">The Magazine That Doesn't Fool You</p>
     <h1>About Laceia</h1>
     <p class="about-standfirst">A women's fashion &amp; beauty digital magazine for real occasions, real budgets and real life.</p>

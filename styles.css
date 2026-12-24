@@ -317,3 +317,10 @@ body{padding-bottom:0}
   .grid.cols-4 .thumb-label{font-size:17px}
   .grid.cols-4 .card-num{font-size:34px;top:-16px;left:0}
 }
+/* Small familiar back arrow (approved v2) */
+.back-row{display:flex;align-items:center;justify-content:flex-start;margin:0 0 14px;text-align:left}
+.back-arrow{appearance:none;-webkit-appearance:none;width:36px;height:36px;min-width:36px;padding:0;margin:0;border:1px solid #d9c8a9;border-radius:50%;background:#fffdf8;color:#2b1d16;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 4px rgba(43,29,22,.08)}
+.back-arrow svg{width:18px;height:18px;display:block}
+.back-arrow:hover{background:#f7ecd9}
+.back-arrow:focus-visible{outline:2px solid #b08a3c;outline-offset:2px}
+@media(max-width:767px){.back-row{margin-bottom:10px}.back-arrow{width:36px;height:36px;min-width:36px}}
