@@ -62,3 +62,7 @@ Burgundy Nails 2026-12-20 (real photo, Pexels License):
 Layered Bob Haircuts 2026-12-23 (real photo, Pexels License):
 - images/articles/layered-bob-haircuts.jpg: 'A Beautiful Woman in Black Shirt with Shoulder Length Hair' by Néo Rioux, https://www.pexels.com/photo/6364028/ (crop/resize 1200x800)
 - images/pins/layered-bob-haircuts-pin.jpg: same original, 1000x1500 Pin composite (full-bleed crop + LACEIA masthead + gold headline, no panel)
+
+Extra Trend Pack 2027-01-02 (AI-generated originals for Laceia, corrected fuller-face Pin demos approved by Rifat; article heroes are diptych crops of the same originals):
+- images/articles/soft-matte-makeup-2027.jpg + images/pins/soft-matte-makeup-2027-pin.jpg + images/pins/taupe-blush-tonal-sculpting-pin.jpg: AI-generated originals, source pins/extra-trend-demo-2027-01-02-face-fix/ (Soft Matte + Taupe corrected demos)
+- images/articles/puddle-jeans-ladylike-bags-2027.jpg + images/pins/puddle-jeans-ladylike-bags-2027-pin.jpg + images/pins/ladylike-bags-are-back-pin.jpg: AI-generated originals, source pins/extra-trend-demo-2027-01-02-face-fix/ (Puddle Jeans + Ladylike Bags corrected demos)
